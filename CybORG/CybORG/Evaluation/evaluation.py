@@ -40,7 +40,8 @@ if __name__ == "__main__":
     wrap_line = lines.split('\n')[1].split('return ')[1]
 
     # Change this line to load your agent
-    agent = BlueLoadAgent()
+    model_path = str(inspect.getfile(CybORG))[:-10] + '/Evaluation/ppo_blue'
+    agent = BlueLoadAgent(model_file=model_path)
 
     print(f'Using agent {agent.__class__.__name__}, if this is incorrect please update the code to load in your agent')
 
