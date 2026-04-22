@@ -7,8 +7,8 @@ from CybORG.Agents.Wrappers import ChallengeWrapper
 MAX_STEPS = 100
 TOTAL_TIMESTEPS = 1000
 
-SCENARIO_PATH = '../Shared/Scenarios/Scenario2.yaml'
-MODEL_PATH = '../Evaluation/ppo_blue'
+SCENARIO_PATH = '../../Shared/Scenarios/Scenario2.yaml'
+MODEL_PATH = '../../Evaluation/models/ppo_bline'
 
 
 def main():
